@@ -1,0 +1,18 @@
+body {
+    background-image: url("greenhouse_bg_placeholder.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.botoes{
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+
+    position: absolute;
+    bottom: 130px;
+    left: 50%;
+    transform: translateX(-50%)    
+}
