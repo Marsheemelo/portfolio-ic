@@ -16,3 +16,9 @@ body {
     left: 50%;
     transform: translateX(-50%)    
 }
+
+.botoes button {
+  background-color: transparent; 
+  border: none;                  
+  cursor: pointer;               
+}

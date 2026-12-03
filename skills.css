@@ -1,0 +1,27 @@
+body {
+    background-image: url("skills_placeholder.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.livro{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.postit{
+    display: flex;
+    gap: 70px;
+}
+
+.links-postit{
+    font-size: 150%;
+    
+}
+
+#botao_voltar{
+    cursor: pointer; 
+}

@@ -1,0 +1,27 @@
+body {
+    background-image: url("projetos_bg_placeholder.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.botoes {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 300px);
+    grid-template-rows: repeat(2, 240px);
+
+    gap: 100px;
+    padding: 10px;
+
+    margin-left: 700px;
+    margin-top: 80px;
+
+}
+
+#botao_voltar{
+    cursor: pointer; 
+}
+
