@@ -1,5 +1,5 @@
 body {
-    background-image: url("sobremim_bg_placeholder.png");
+    background-image: url("sobremim_bg.png");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -10,22 +10,38 @@ body {
     color: beige;
     position: absolute;
     top: 200px;
-    left: 20%;
+    left: 30%;
     transform: translateX(-50%);
 
     font-size: 400%;
+    font-family: 'Caveat', cursive;
+}
+.texto-lousa p:first-of-type {
+  padding-right: 300px; 
 }
 
-p{
+.texto-lousa{
+    padding-right: 20px;
     color: beige;
     position: absolute;
     top: 300px;
     left: 45%;
     transform: translateX(-50%);
 
-    font-size: 280%;
+    font-size: 200%;
+    font-family: 'Caveat', cursive;
+    
+    line-height: 1.35;    
+    margin-bottom: 5px;
 }
 
 #botao_voltar{
+  padding: 10px 24px;
+  border-radius: 9999px;
+    color: gray;
+    font-size: 200%;
     cursor: pointer; 
+    background-color: lightblue;
+    border-style: dotted;
+    border-color: gray;
 }

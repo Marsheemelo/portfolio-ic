@@ -1,5 +1,5 @@
 body {
-    background-image: url("skills_placeholder.png");
+    background-image: url("skills_bg.png");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -8,20 +8,25 @@ body {
 
 .livro{
     display: flex;
-    justify-content: center;
-    gap: 40px;
+    gap: 150px;
+    padding-left:150px ;
+    padding-top: 100px;
+    padding-bottom: 300px;
 }
 
 .postit{
-    display: flex;
-    gap: 70px;
-}
-
-.links-postit{
     font-size: 150%;
-    
+    padding-left: 250px;
+    line-height: 150%;
 }
 
 #botao_voltar{
+  padding: 10px 24px;
+  border-radius: 9999px;
+    color: gray;
+    font-size: 200%;
     cursor: pointer; 
+    background-color: lightblue;
+    border-style: dotted;
+    border-color: gray;
 }

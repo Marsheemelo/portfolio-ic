@@ -7,18 +7,55 @@ body {
 }
 
 .botoes{
-    display: flex;
-    gap: 100px;
-    justify-content: center;
-
     position: absolute;
-    bottom: 130px;
-    left: 50%;
-    transform: translateX(-50%)    
+    bottom: 2%;
+    left: 0;                 
+    width: 100%;              
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: end;
 }
 
 .botoes button {
   background-color: transparent; 
   border: none;                  
   cursor: pointer;               
+}
+
+.botao-link{
+    position: relative;
+    transition: transform 0.2s ease;
+    transform-origin: bottom center;
+}
+
+.etiqueta {
+  position: absolute;
+  bottom: 18%;        
+  left: 50%;          
+  transform: translateX(-50%); 
+  
+  color: #f8fafc;     
+  font-size: 2rem;
+  font-family: 'Caveat', cursive; 
+  white-space: nowrap; 
+  pointer-events: none; 
+}
+
+.etiquetaX{
+  position: absolute;
+  bottom: 12%;        
+  left: 50%;          
+  transform: translateX(-50%); 
+  
+  color: #f8fafc;     
+  font-size: 2rem; 
+  font-family: 'Caveat', cursive;
+  white-space: nowrap; 
+  pointer-events: none;
+}
+
+.botao-link:hover{
+  transform: rotate(3deg) scale(1.04); 
 }

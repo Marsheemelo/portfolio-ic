@@ -1,5 +1,5 @@
 body {
-    background-image: url("projetos_bg_placeholder.png");
+    background-image: url("projetos_bg.png");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -13,15 +13,91 @@ body {
     grid-template-columns: repeat(2, 300px);
     grid-template-rows: repeat(2, 240px);
 
-    gap: 100px;
+    gap: 150px;
     padding: 10px;
 
-    margin-left: 700px;
-    margin-top: 80px;
+    margin-left: 600px;
+    margin-top: 50px;
 
 }
 
+.botoes img{
+    width: 400px;
+    height: 400px;
+}
+
+.botoes button{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
 #botao_voltar{
+  padding: 10px 24px;
+  border-radius: 9999px;
+    color: gray;
+    font-size: 200%;
     cursor: pointer; 
+    background-color: lightblue;
+    border-style: dotted;
+    border-color: gray;
+}
+
+.botao-link{
+    position:relative;
+    transition: transform 0.2s ease;
+    transform-origin: bottom center;
+}
+
+.etiqueta{
+    position: absolute;
+  bottom: 40%;        
+  left: 70%;          
+  transform: translateX(-50%); 
+  
+  color: black;     
+  font-size: 3rem;
+  font-family: 'Caveat', cursive; 
+  white-space: nowrap; 
+  pointer-events: none; 
+}
+
+.botao-link:hover{
+  transform: rotate(3deg) scale(1.04); 
+}
+
+.botao-link {
+  position: relative;
+}
+
+.tooltip {
+  position: absolute;
+  bottom: 105%;                  
+  left: 50%;
+  transform: translateX(-50%);   
+
+  width: max-content;
+  max-width: 220px;              
+  background-color: #1e293b;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  line-height: 1.3;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+
+  
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 10;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.botao-link:hover .tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(-5px);
 }
 

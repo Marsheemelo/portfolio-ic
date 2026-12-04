@@ -1,5 +1,5 @@
 body {
-    background-image: url("contato_placeholder.png");
+    background-image: url("contato_bg.png");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -7,18 +7,104 @@ body {
 }
 
 #botao_voltar{
+  padding: 10px 24px;
+  border-radius: 9999px;
+    color: gray;
     font-size: 200%;
     cursor: pointer; 
+    background-color: lightblue;
+    border-style: dotted;
+    border-color: gray;
 }
 
 .ferramentas{
+    padding-left: 20%;
     display: grid;
+    gap: 9%;
     grid-template-columns: repeat(3, 300px);
     grid-template-rows: repeat(2, 300px);
+}
+
+.ferramentas img {
+  width: 400px;       
+  height: 400px;      
+    
 }
 
 .ferramentas button {
   background-color: transparent; 
   border: none;                  
   cursor: pointer;               
+}
+
+.botao-link{
+    position: relative;
+    transition: transform 0.2s ease;
+    transform-origin: bottom center;
+}
+
+.botao-link:hover{
+  transform: rotate(3deg) scale(1.04); 
+}
+
+.etiqueta1 {
+  position: absolute;
+  bottom: 5%;        
+  left: 75%;          
+  transform: translateX(-50%) rotate(-25deg); 
+  
+  color: #f8fafc;     
+  font-size: 2rem;
+  font-family: 'Caveat', cursive; 
+  white-space: nowrap; 
+  pointer-events: none; 
+}
+
+.etiqueta2 {
+  position: absolute;
+  bottom: -10%;        
+  left: 60%;          
+  transform: translateX(-50%) rotate(30deg); 
+  
+  color: #f8fafc;     
+  font-size: 2rem;
+  font-family: 'Caveat', cursive; 
+  white-space: nowrap; 
+  pointer-events: none; 
+}
+.etiqueta3 {
+  position: absolute;
+  bottom: 30%;        
+  left: 50%;          
+  transform: translateX(-50%) rotate(-25deg); 
+  
+  color: #f8fafc;     
+  font-size: 2rem;
+  font-family: 'Caveat', cursive; 
+  white-space: nowrap; 
+  pointer-events: none; 
+}
+.etiqueta4 {
+  position: absolute;
+  bottom: -10%;        
+  left: 65%;          
+  transform: translateX(-50%) rotate(25deg); 
+  
+  color: #f8fafc;     
+  font-size: 2rem;
+  font-family: 'Caveat', cursive; 
+  white-space: nowrap; 
+  pointer-events: none; 
+}
+.etiqueta5 {
+  position: absolute;
+  bottom: 0%;        
+  left: 95%;          
+  transform: translateX(-50%) rotate(-25deg); 
+  
+  color: #f8fafc;     
+  font-size: 2rem;
+  font-family: 'Caveat', cursive; 
+  white-space: nowrap; 
+  pointer-events: none; 
 }
